@@ -69,7 +69,7 @@ csv,参考数据来源
 
 ## 数据来源
 #### IP数据库
-@geolite2 uptime:2026.09.04
+@geolite2 uptime:2026.12.14
 
 #### MAC数据库
-@MACLookup uptime:2026.09.04
+@MACLookup uptime:2026.12.14
